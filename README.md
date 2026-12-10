@@ -2,7 +2,7 @@
 
 Compact MATLAB implementations of the design procedures in Supplementary Notes 5–7. The package contains physical parameter presets, longitudinal-bandwidth constraints, multi-plane phase optimization, fidelity evaluation and device-encoding interfaces.
 
-The supplied example uses a synthetic target. Experimental target images, measured source data and nanopillar response libraries are separate inputs; this package does not regenerate the published figures without them.
+The supplied example uses a synthetic target. Experimental target images, measured source data and nanopillar response libraries are separate inputs.
 
 ## Start
 
@@ -53,8 +53,3 @@ PCC is measured **before** target-amplitude replacement. DoF uses the connected 
 
 `PI_device_interface` prepares SLM phase/support maps, RGB channel spectra, or the two grating-corrected composite vector kinoforms. Hooks `slm`, `supercell` and `nanopillar` connect these fields to measured device responses and layout generation. A binary annular amplitude support is an **effective filtered spectrum**, not an amplitude mask automatically produced by a phase-only device. Input RGB power ratios and device efficiencies are not inferred from PCC.
 
-## Files and verification
-
-See [the concise parameter tables](docs/Experimental_Configurations.md) and [the Chinese code guide](Algorithmic_Procedures_Guide_CN.md).
-
-No additional MATLAB toolbox is used. `selftest_PI.m` is supplied for execution in MATLAB. MATLAB/Octave was unavailable in the preparation environment, so native execution has **not** been verified there. Independent numerical checks covered the spectral bandwidths, coordinate scaling, Stokes conventions and fidelity formulas; they are not experimental validation.
